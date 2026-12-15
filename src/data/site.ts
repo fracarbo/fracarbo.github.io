@@ -9,9 +9,8 @@ export const site = {
     eveents: 'https://eveents.it/',
   },
   nav: [
-    { href: '#lavori', label: 'Eveents' },
+    { href: '#lavori', label: 'Lavori' },
     { href: '#servizi', label: 'Servizi' },
-    { href: '#stack', label: 'Strumenti' },
     { href: '#percorso', label: 'Percorso' },
   ],
 };

@@ -1,9 +1,16 @@
 {
-  "palettes": [],
-  "types": [],
+  "palettes": [
+    "putty-black-teal"
+  ],
+  "types": [
+    "archivo"
+  ],
   "dealt": [
     "host",
     "manrope",
-    "outfit"
+    "outfit",
+    "work-sans",
+    "figtree",
+    "archivo"
   ]
 }
