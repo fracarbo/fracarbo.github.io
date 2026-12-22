@@ -1,137 +1,191 @@
 <!DOCTYPE html>
-<html>
+<html lang="it">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Francesco Carbonetto · Sviluppatore full-stack Laravel e Vue</title>
+  <meta name="description" content="Sviluppatore full-stack freelance specializzato in Laravel e Vue, founder di Eveents. Lavoro da remoto con agenzie e startup, con un occhio sempre sul prodotto.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Francesco Carbonetto · Sviluppatore full-stack Laravel e Vue">
+  <meta property="og:description" content="Freelance full-stack, founder di Eveents. Prodotti digitali pensati per chi li usa.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23000'/%3E%3Ctext x='16' y='24' font-family='Impact,sans-serif' font-size='22' text-anchor='middle' fill='%23D8FF3F'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Space+Grotesk:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js"></script>
-  <title>fra_carbo_</title>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <nav class="navbar navbar-dark navbar-expand-lg fixed-top font-monospace">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">fra_carbo_</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse">
-        <div class="navbar-nav ms-auto">
-          <a class="nav-link" href="#projects">Projects</a>
-          <a class="nav-link" href="#contacts">Contacts</a>
-        </div>
-      </div>
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a class="nav__logo" href="#top">fra<b>_</b>carbo<b>_</b></a>
+      <nav class="nav__links" aria-label="Principale">
+        <a href="#progetti">Progetti</a>
+        <a href="#approccio">Approccio</a>
+        <a href="#percorso">Percorso</a>
+        <a href="#stack">Stack</a>
+      </nav>
+      <a class="btn btn--primary nav__cta" href="mailto:carbonettof@gmail.com">Scrivimi</a>
     </div>
-  </nav>
-  <header class="hero d-flex align-items-center">
-    <div class="container my-5">
-      <div class="row">
-        <div class="col-md-6 animate__animated animate__fadeInDown">
-          <span class="font-monospace">Ciao, mi chiamo</span>
-          <h1 class=""><strong>Francesco Carbonetto.</strong></h1>
-          <h2>Sono uno sviluppatore web,</h2>
-          <p>
-            mi sono appassionato alla programmazione nel 2016 perché mi permette di esprimere la mia creatività e creare dei prodotti digitali utili per le persone e da allora non ho mai smesso di imparare.
-          </p>
-          <a href="#contacts" class="btn btn-outline-secondary btn-lg mt-5">Contact me</a>
-        </div>
-        <div class="col-md-6">
-          <img
-            style="max-height: 250px;"
-            class="img-fluid mx-auto d-block rounded-circle mt-3"
-            src="img/fra_carbo_.png"
-            alt="fra_carbo_">
-        </div>
-      </div>
-    </div>
-    
   </header>
-  <main>
-    <!-- Projects -->
-    <section id="projects">
-      <div class="container py-4">
-        <h3 class="text-center text-mono mb-3">Projects</h3>
-        <div class="row">
-          <div v-for="project in projects" class="col-md-4">
-            <div class="card mb-3 bg-light text-dark" style="max-width: 540px;">
-              <div class="row g-0">
-                <div class="col-md-4">
-                  <img :src="project.image || 'img/placeholder-image.png'" class="img-fluid rounded-start" :alt="project.title">
-                </div>
-                <div class="col-md-8">
-                  <div class="card-body">
-                    <h5 class="card-title"><strong>{{ project.title }}</strong></h5>
-                    <p class="card-text">{{ project.description }}</p>
-                    <p class="card-text text-mono">
-                    <small v-for="technology in project.technologies">
-                      <span class="badge rounded-pill bg-secondary">{{ technology }}</span>
-                      <span> </span>
-                    </small>
-                    </p>
-                    <div class="d-grid gap-2">
-                      <a :href="project.link" target="_blank" class="btn btn-primary">View project</a>
-                      <a v-if="project.github" :href="project.github" target="_blank" class="btn btn-outline-secondary">Github</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <a class="hero__pill" href="#contatti"><span class="dot"></span>Disponibile per progetti freelance <span class="muted">· da remoto</span></a>
+          <h1 class="headline" data-reveal data-accent-from="3">Software fatto per chi lo usa.</h1>
+          <p class="hero__lead fade-up">Sono <strong>Francesco</strong>, sviluppatore full-stack freelance con Laravel e Vue. Lavoro con agenzie e startup, e ho sempre un occhio sul prodotto, non solo sul codice.</p>
+          <div class="hero__cta fade-up">
+            <a class="btn btn--white btn--lg" href="#progetti">Guarda i progetti</a>
+            <a class="btn btn--ghost btn--lg" href="mailto:carbonettof@gmail.com">Parliamone</a>
+          </div>
+        </div>
+        <div class="portrait fade-up">
+          <img src="img/fra_carbo_.png" alt="Francesco Carbonetto" width="500" height="500">
+          <div class="portrait__tag"><small>Torrenova · Sicilia</small><span>Founder di Eveents</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="strip" aria-hidden="true">
+      <div class="strip__track">
+        <span>Laravel</span><span>Vue</span><span>Nuxt</span><span>API</span><span>SQL</span><span>Tailwind</span><span>AI agentica</span><span>Prodotto</span><span>Laravel</span><span>Vue</span><span>Nuxt</span><span>API</span><span>SQL</span><span>Tailwind</span><span>AI agentica</span><span>Prodotto</span>
+      </div>
+    </div>
+
+    <section id="progetti">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Progetti</span>
+          <h2 class="headline" data-reveal data-accent-from="2">Cose che costruisco anche per me.</h2>
+          <p>Avere un prodotto mio ha cambiato il modo di guardare quelli degli altri.</p>
+        </div>
+
+        <article class="feature fade-up">
+          <div class="feature__body">
+            <div class="feature__tags"><span class="badge">Founder</span><span class="badge badge--muted">Laravel</span><span class="badge badge--muted">Vue · Nuxt</span><span class="badge badge--muted">App mobile</span></div>
+            <h3>Eveents</h3>
+            <p>Scoprire cosa succede vicino a te non dovrebbe richiedere dieci app e un po’ di fortuna. Eveents raccoglie dal web i concerti, le serate, le mostre e le sagre della tua zona in un posto solo. Ogni giorno scansiona il web e tiene la lista aggiornata, così non perdi quello che ti sarebbe piaciuto.</p>
+            <div class="feature__stats">
+              <div><b>1</b><span>posto per tutti gli eventi</span></div>
+              <div><b>Ogni giorno</b><span>scansione automatica</span></div>
+              <div><b>Web + app</b><span>sito, PWA e mobile</span></div>
+            </div>
+            <div><a class="btn btn--primary" href="https://eveents.it/" target="_blank" rel="noopener">Apri Eveents</a></div>
+          </div>
+          <div class="feature__art" aria-hidden="true">
+            <div class="cards">
+              <div class="ev"><i><span><small>SAB</small>23</span></i><div><b>La serata giusta, a due passi</b><span>Concerto · Taormina</span></div></div>
+              <div class="ev"><i><span><small>DOM</small>24</span></i><div><b>Sagra d’inverno</b><span>Food festival · Messina</span></div></div>
+              <div class="ev"><i><span><small>VEN</small>29</span></i><div><b>Mostra al museo</b><span>Mostra · Catania</span></div></div>
             </div>
           </div>
+        </article>
+
+        <div class="grid stagger">
+          <a class="card" href="https://jackbox.netlify.app/" target="_blank" rel="noopener">
+            <span class="badge badge--muted">Web app</span>
+            <h3>Jackbox</h3>
+            <p>Gli organizzatori di eventi musicali lasciano che siano gli ospiti a suggerire i brani da suonare. Più funzioni in arrivo per DJ e ospiti.</p>
+            <div class="card__foot"><span class="chip">Vue · Firebase</span><span class="card__go">Provalo →</span></div>
+          </a>
+          <a class="card" href="https://www.linkedin.com/in/francesco-carbonetto/" target="_blank" rel="noopener">
+            <span class="badge badge--muted">Guida · 57 pagine</span>
+            <h3>Ingegneria del software per vibe coders</h3>
+            <p>Come costruire software con l’AI senza perdere il controllo: client, server e dati, Git, lettura degli errori, sicurezza e deploy.</p>
+            <div class="card__foot"><span class="chip">Autopubblicata</span><span class="card__go">Leggi →</span></div>
+          </a>
+          <div class="card">
+            <span class="badge badge--muted">Side project</span>
+            <h3>Mamé</h3>
+            <p>Chiosco con piscina e campi sportivi a Galati Mamertino. D’estate mi occupo di operations, contenuti ed eventi, e ogni tanto salgo anche in console.</p>
+            <div class="card__foot"><span class="chip">Operations · Eventi</span></div>
+          </div>
+        </div>
+
+        <div class="minor">
+          <span>Più vecchi</span>
+          <a class="chip" href="https://github.com/fracarbo/brainvita" target="_blank" rel="noopener">Brain Vita</a>
+          <a class="chip" href="https://github.com/fracarbo/guess-movie" target="_blank" rel="noopener">Guess Movie</a>
+          <a class="chip" href="https://github.com/fracarbo/squadshuffle" target="_blank" rel="noopener">Squad Shuffle</a>
+          <a class="chip" href="https://github.com/fracarbo/treadmill-timer" target="_blank" rel="noopener">Treadmill Timer</a>
         </div>
       </div>
     </section>
 
-    <!-- Contacts -->
-    <section id="contacts" class="contacts">
-      <div class="container py-5 text-center ">
-        <h3 class="text-mono mb-3">Get in touch</h3>
-        <p class="my-4">
-          I’m a software engineer specializing in building (and occasionally designing) exceptional digital experiences.
-          Currently, I’m focused on building accessible, human-centered products at
-        </p>
-        <a href="mailto:carbonettof@gmail.com" class="btn btn-secondary btn-lg">Send me an email</a>
-        <div class="row mt-4 fs-4">
-          <div class="col"><a href="http://www.instagram.com/fra_carbo_" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a></div>
-          <div class="col"><a href="https://www.linkedin.com/in/francesco-carbonetto-306a2a240/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a></div>
-          <div class="col"><a href="https://github.com/fracarbo" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></div>
+    <section id="approccio">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Approccio</span>
+          <h2 class="headline" data-reveal data-accent-from="0">Prima il perché.</h2>
+          <p>Parto dal problema e verifico che la soluzione lo risolva in modo efficace ed efficiente, prima di costruire qualsiasi cosa.</p>
+        </div>
+        <div class="principles stagger">
+          <div class="principle"><small>01</small><h3>Esperienza utente</h3><p>Il software esiste per chi lo usa, non per chi lo scrive.</p></div>
+          <div class="principle"><small>02</small><h3>Sicurezza</h3><p>Non si aggiunge alla fine.</p></div>
+          <div class="principle"><small>03</small><h3>Pragmatismo</h3><p>La soluzione giusta non è la più elegante: è quella che risolve il problema e si mantiene nel tempo.</p></div>
+          <div class="principle principle--hl"><small>AI</small><h3>Con metodo</h3><p>Uso l’AI in modo agentico e strutturato: accelera analisi, sviluppo, test e rilascio, ma la visione del sistema resta mia.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="percorso">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Percorso</span>
+          <h2 class="headline" data-reveal data-accent-from="2">Da frontend a lead.</h2>
+          <p>Quasi 4 anni in tmr, azienda di telematica su mobilità, energia e IoT. Ho contribuito a progettare l’architettura di diversi software e coordinato un team di 3 sviluppatori.</p>
+        </div>
+        <ol class="tl stagger">
+          <li><time>Nov 2026 — oggi</time><div><h3>Full-stack developer freelance</h3><p>Laravel e Vue, AI e automazioni, da remoto per agenzie e startup.</p></div><span class="badge">Ora</span></li>
+          <li><time>Gen 2025 — Set 2026</time><div><h3>Lead System Developer · tmr</h3><p>Architettura dei sistemi, project management e coordinamento di un team di 3 sviluppatori.</p></div></li>
+          <li><time>Gen 2024 — Gen 2025</time><div><h3>Full-Stack Engineer · tmr</h3><p>Backend Laravel, database SQL e API.</p></div></li>
+          <li><time>Mar 2023 — Ott 2026</time><div><h3>Frontend Engineer · tmr</h3><p>Interfacce Vue.js per dashboard di mobilità, energia e IoT, e il nuovo sito dell’azienda.</p></div></li>
+          <li><time>In scrittura</time><div><h3>Eveents, il mio prodotto</h3><p>Dall’idea alla piattaforma: scraping, curatela degli eventi, sito, PWA e app mobile.</p></div><span class="badge badge--muted">Founder</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Stack</span>
+          <h2 class="headline" data-reveal data-accent-from="2">Gli strumenti che uso.</h2>
+        </div>
+        <div class="stack__label">Ogni giorno</div>
+        <div class="stack stagger"><span class="chip is-main">Laravel</span><span class="chip is-main">Vue.js</span><span class="chip">Nuxt</span><span class="chip">Tailwind</span><span class="chip">SQL</span><span class="chip">API REST</span></div>
+        <div class="stack__label">Quando serve</div>
+        <div class="stack stagger"><span class="chip">Expo · React Native</span><span class="chip">Firebase</span><span class="chip">PostHog</span><span class="chip">Git</span><span class="chip">Agenti AI e MCP</span><span class="chip">Automazioni</span></div>
+      </div>
+    </section>
+
+    <section id="contatti" class="closing">
+      <div class="wrap">
+        <div class="closing__box fade-up">
+          <span class="eyebrow">Lavoriamo insieme se</span>
+          <h2 class="headline">Hai un progetto?</h2>
+          <p>Sei un’agenzia o una startup e cerchi uno sviluppatore attento al prodotto, pragmatico e in continuo aggiornamento, per un progetto o una collaborazione continuativa da remoto.</p>
+          <div class="closing__row">
+            <a class="btn btn--primary btn--lg" href="mailto:carbonettof@gmail.com">Scrivimi un’email</a>
+            <a class="btn btn--ghost btn--lg" href="https://www.linkedin.com/in/francesco-carbonetto/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn--ghost btn--lg" href="https://github.com/fracarbo" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
+
   <footer>
-    <div class="container text-mono text-center py-4">
-      <span class="align-middle">Designed and built by Francesco Carbonetto</span>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Francesco Carbonetto · Torrenova, Sicilia</span>
+      <nav aria-label="Social">
+        <a href="https://www.instagram.com/fra_carbo_" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/francesco-carbonetto/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/fracarbo" target="_blank" rel="noopener">GitHub</a>
+      </nav>
     </div>
   </footer>
-  <script type="module">
-    import { createApp } from 'https://unpkg.com/petite-vue?module'
-    createApp({
-      projects: [
-        {
-          title: 'Jackbox',
-          image: '',
-          description: 'Project description',
-          technologies: ['Bulma', 'Vue CLI', 'Firebase'],
-          link: 'https://jackbox.netlify.app/'
-        },
-        {
-          title: 'Team Balancer',
-          image: '',
-          description: 'Project description',
-          technologies: ['Vue', 'Bootstrap'],
-          link: 'http://fracarbo.altervista.org/Team%20Balancer/',
-          github: 'https://github.com/fracarbo/team-balancer'
-        },
-        {
-          title: 'Guess Movie',
-          image: '',
-          description: 'Project description',
-          technologies: ['Vue', 'PHP', 'TMDB API', 'Bootstrap'],
-          link: 'http://fracarbo.altervista.org/GuessMovie/',
-          github: 'https://github.com/fracarbo/guess-movie'
-        },
-      ]
-    }).mount()
-  </script>
 </body>
 </html>
